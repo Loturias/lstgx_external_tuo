@@ -60,12 +60,6 @@ Third party libraries for [LuaSTG-x](https://github.com/Xrysnow/LuaSTG-x).
 - Version: git 3cdd4a9
 - License: zlib
 
-## Native File Dialog (Windows, Linux and macOS only)
-
-- [![Upstream](https://img.shields.io/github/v/tag/mlabbe/nativefiledialog?label=Upstream)](https://github.com/mlabbe/nativefiledialog)
-- Version: release_116 (git 67345b8)
-- License: zlib
-
 ## Yuescript
 
 - [![Upstream](https://img.shields.io/github/v/tag/IppClub/YueScript?label=Upstream)](https://github.com/IppClub/YueScript)
