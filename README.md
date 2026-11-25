@@ -14,17 +14,12 @@ Third party libraries for [LuaSTG-x](https://github.com/Xrysnow/LuaSTG-x).
 - Version: 9.0 ([avbuild](https://github.com/wang-bin/avbuild) ad500d5, lite)
 - License: LGPL-2.1-or-later
 
-## libzip
-
-- [![Upstream](https://img.shields.io/github/v/release/nih-at/libzip?label=Upstream)](https://github.com/nih-at/libzip)
-- Version: 1.12.1
-- License: BSD-3-Clause
-
 ## libzippp
 
 - [![Upstream](https://img.shields.io/github/v/release/ctabin/libzippp?label=Upstream)](https://github.com/ctabin/libzippp)
 - Version: 7.1.0 (git 7e65f6c)
 - License: BSD-3-Clause
+- Retained source snapshot. LuaSTG-x archive I/O uses the libzip submodule in cocos-x-external.
 
 ## LuaExtensions
 
