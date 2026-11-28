@@ -36,7 +36,7 @@ set(${target_name}_src
 add_library(${target_name} STATIC
   ${${target_name}_src}
 )
-use_cocos2dx_compile_options(${target_name})
+use_cocos_compile_options(${target_name})
 
 target_include_directories(${target_name} INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/src/include)
 
