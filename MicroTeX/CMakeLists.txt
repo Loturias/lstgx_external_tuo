@@ -4,7 +4,7 @@ set(lib_name MicroTeX)
 set(target_name ext_${lib_name})
 
 project(${lib_name})
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 20)
 
 set(src_dir ${CMAKE_CURRENT_SOURCE_DIR}/src/src)
 
@@ -96,14 +96,16 @@ add_library(${target_name} STATIC
   ${src_dir}/render.cpp
 )
 
-use_cocos2dx_compile_options(${target_name})
-add_compile_options("/utf-8")
+use_cocos_compile_options(${target_name})
+if(MSVC)
+  target_compile_options(${target_name} PRIVATE /utf-8)
+endif()
 
 target_include_directories(${target_name} PRIVATE ${src_dir})
 target_include_directories(${target_name} INTERFACE ${src_dir})
 
 target_link_libraries(${target_name} tinyxml2)
-target_include_directories(${target_name} PRIVATE ${COCOS2DX_ROOT_PATH}/external/tinyxml2)
+target_include_directories(${target_name} PRIVATE ${COCOS_ROOT_PATH}/external/tinyxml2)
 
 set_target_properties(${target_name}
   PROPERTIES
